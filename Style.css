@@ -1,0 +1,69 @@
+﻿body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(to bottom right, #e6f2ff, #ffffff);
+    padding: 30px;
+    text-align: center;
+    color: #1a1a1a;
+    font-size: 20px;
+}
+
+h1 {
+    color: #0a3d62;
+    font-size: 56px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+h2 {
+    color: #1e90ff;
+    margin-bottom: 20px;
+    font-size: 32px;
+}
+
+#add-task input {
+    padding: 14px;
+    margin: 6px;
+    border-radius: 10px;
+    border: 2px solid #1e90ff;
+    font-size: 22px; 
+    background-color: #f7fbff;
+}
+
+#add-task button {
+    padding: 14px 26px;
+    font-size: 22px;
+    border-radius: 20px;
+    background-color: #1e90ff;
+    border: none;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+    #add-task button:hover {
+        background-color: #63b3ff;
+        transform: scale(1.1);
+    }
+
+#task-list li {
+    background-color: #f2f7fb;
+    margin: 14px auto;
+    padding: 18px;
+    width: 360px;
+    border-radius: 15px;
+    font-size: 24px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.15);
+    border-left: 6px solid #1e90ff;
+}
+
+    #task-list li button {
+        background-color: #333333;
+        border: none;
+        border-radius: 12px;
+        padding: 8px 14px;
+        cursor: pointer;
+        font-size: 18px; 
+        color: white;
+        transition: 0
